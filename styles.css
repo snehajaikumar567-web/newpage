@@ -1,0 +1,110 @@
+:root {
+  --primary-color: #0066ff;
+  --secondary-color: #00c9a7;
+  --dark-bg: #0f172a;
+  --light-bg: #f9f9f9;
+  --text-dark: #333;
+  --text-light: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.main-navbar {
+  background-color: var(--dark-bg);
+}
+.main-navbar .navbar-brand {
+  color: var(--text-light);
+  font-size: 1.5rem;
+}
+.main-navbar .navbar-brand span {
+  color: var(--secondary-color);
+}
+.main-navbar .nav-link {
+  color: var(--text-light);
+  transition: color 0.3s;
+}
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
+  color: var(--secondary-color);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)),
+    url("data-science-1.png") no-repeat center center / cover;
+  min-height: 70vh;
+  text-align: center;
+}
+
+/* Orientation Section */
+.orientation-section {
+  background-color: var(--light-bg);
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Pricing Section */
+.pricing-section {
+  background: #fff;
+}
+.price-box {
+  border: 2px solid #eee;
+  transition: all 0.3s ease;
+}
+.price-box:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-6px);
+}
+.price-box.highlight {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--text-light);
+}
+.price-box.highlight h3,
+.price-box.highlight p {
+  color: var(--text-light);
+}
+
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+.contact-section input,
+.contact-section textarea {
+  border-radius: 8px;
+  border: none;
+  padding: 12px;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--dark-bg);
+}
+.footer span {
+  color: var(--secondary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
